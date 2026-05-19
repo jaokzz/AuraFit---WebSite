@@ -2,7 +2,7 @@
 
 import { useRef, useEffect } from "react"
 import Link from "next/link"
-import { motion, useScroll, useTransform } from "framer-motion"
+import { motion, useScroll, useTransform, useMotionValue, useSpring } from "framer-motion"
 import { ArrowDown } from "lucide-react"
 
 const EASE = [0.16, 1, 0.3, 1] as const
@@ -18,6 +18,45 @@ const PARTICLES = [
   { top: "38%", left: "93%", size: 5,  anim: "float-b", dur: "10s", delay: "3.1s" },
   { top: "78%", left: "48%", size: 6,  anim: "float-c", dur: "7s",  delay: "1.8s" },
 ] as const
+
+function MagneticLink({ href, children, className }: { href: string; children: React.ReactNode; className: string }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const mx = useMotionValue(0)
+  const my = useMotionValue(0)
+  const sx = useSpring(mx, { stiffness: 180, damping: 18 })
+  const sy = useSpring(my, { stiffness: 180, damping: 18 })
+
+  const onMouseMove = (e: React.MouseEvent) => {
+    const r = ref.current!.getBoundingClientRect()
+    const dx = e.clientX - (r.left + r.width / 2)
+    const dy = e.clientY - (r.top + r.height / 2)
+    const dist = Math.sqrt(dx * dx + dy * dy)
+    if (dist < 90) {
+      mx.set(dx * 0.32)
+      my.set(dy * 0.32)
+    }
+  }
+
+  const onMouseLeave = () => {
+    mx.set(0)
+    my.set(0)
+  }
+
+  return (
+    <motion.div
+      ref={ref}
+      style={{ x: sx, y: sy }}
+      whileHover={{ scale: 1.04 }}
+      whileTap={{ scale: 0.97 }}
+      onMouseMove={onMouseMove}
+      onMouseLeave={onMouseLeave}
+    >
+      <Link href={href} className={className}>
+        {children}
+      </Link>
+    </motion.div>
+  )
+}
 
 export function Hero() {
   const ref = useRef<HTMLElement>(null)
@@ -62,37 +101,29 @@ export function Hero() {
 
   return (
     <section ref={ref} className="relative h-screen min-h-[600px] overflow-hidden flex items-center justify-center">
-      {/* Scroll parallax wrapper */}
       <motion.div style={{ y: imageY }} className="absolute inset-0 -z-10 scale-110">
-        {/* Mousemove parallax on image only */}
         <div ref={bgRef} className="absolute inset-0">
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{ backgroundImage: `url('${HERO_IMAGE}')` }}
           />
         </div>
-        {/* Overlay stays fixed (no mousemove) */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#1F4035]/60 via-[#1F4035]/45 to-[#0D2D22]/80" />
       </motion.div>
 
-      {/* CSS particles */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
         {PARTICLES.map((p, i) => (
           <div
             key={i}
             className="absolute rounded-full bg-[#E8E2D5]"
             style={{
-              top: p.top,
-              left: p.left,
-              width: p.size,
-              height: p.size,
+              top: p.top, left: p.left, width: p.size, height: p.size,
               animation: `${p.anim} ${p.dur} ease-in-out ${p.delay} infinite`,
             }}
           />
         ))}
       </div>
 
-      {/* Content */}
       <motion.div
         style={{ y: textY, opacity }}
         className="relative z-10 text-center px-4 max-w-4xl mx-auto"
@@ -142,18 +173,15 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 1.1, ease: EASE }}
           className="mt-10"
         >
-          <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
-            <Link
-              href="/produtos"
-              className="inline-flex items-center gap-3 h-14 px-10 rounded-full bg-[#E8E2D5] text-[#1F4035] font-semibold text-sm uppercase tracking-widest hover:bg-white transition-colors duration-300 shadow-2xl"
-            >
-              Explorar coleção
-            </Link>
-          </motion.div>
+          <MagneticLink
+            href="/produtos"
+            className="inline-flex items-center gap-3 h-14 px-10 rounded-full bg-[#E8E2D5] text-[#1F4035] font-semibold text-sm uppercase tracking-widest hover:bg-white transition-colors duration-300 shadow-2xl"
+          >
+            Explorar coleção
+          </MagneticLink>
         </motion.div>
       </motion.div>
 
-      {/* Scroll indicator */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}

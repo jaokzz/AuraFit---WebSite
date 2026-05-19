@@ -5,11 +5,10 @@ import useEmblaCarousel from "embla-carousel-react"
 import Autoplay from "embla-carousel-autoplay"
 import Image from "next/image"
 import Link from "next/link"
-import { motion } from "framer-motion"
+import { motion, AnimatePresence } from "framer-motion"
 
 const EASE = [0.16, 1, 0.3, 1] as const
 
-// Feminine-forward slides; masculine kept last as secondary
 const slides = [
   {
     image: "https://images.unsplash.com/photo-1637315041242-b7684c2b1bcf?w=900&h=1125&fit=crop&q=85",
@@ -59,7 +58,6 @@ export function FeaturedCarousel() {
   }, [emblaApi, onSelect])
 
   return (
-    /* ── Verde dominante ── */
     <section
       className="py-24 md:py-32 bg-[#1F4035]"
       onMouseEnter={() => autoplay.current.stop()}
@@ -75,9 +73,7 @@ export function FeaturedCarousel() {
           className="mb-12 flex items-end justify-between"
         >
           <div>
-            <p className="text-xs uppercase tracking-[0.3em] text-[#E8E2D5]/50 mb-3">
-              Destaques
-            </p>
+            <p className="text-xs uppercase tracking-[0.3em] text-[#E8E2D5]/50 mb-3">Destaques</p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-white">
               Coleções em destaque
             </h2>
@@ -106,9 +102,14 @@ export function FeaturedCarousel() {
                     sizes="(max-width: 640px) 80vw, (max-width: 1024px) 55vw, 30vw"
                     className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   />
-                  {/* Verde no hover overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0D2D22]/90 via-[#1F4035]/20 to-transparent group-hover:from-[#0D2D22]/95 transition-all duration-500" />
-                  <div className="absolute bottom-0 left-0 right-0 p-6">
+                  <motion.div
+                    className="absolute bottom-0 left-0 right-0 p-6"
+                    initial={{ opacity: 0, y: 16 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: false, margin: "-40px" }}
+                    transition={{ duration: 0.6, ease: EASE }}
+                  >
                     <p className="text-xs uppercase tracking-widest text-[#E8E2D5]/70 mb-2">
                       {slide.subtitle}
                     </p>
@@ -123,34 +124,49 @@ export function FeaturedCarousel() {
                         {slide.cta}
                       </Link>
                     </motion.div>
-                  </div>
+                  </motion.div>
                 </div>
               </div>
             ))}
           </div>
         </div>
 
-        {/* Dots */}
-        <div className="mt-8 flex items-center justify-center gap-2" role="tablist">
-          {slides.map((_, i) => (
-            <button
-              key={i}
-              role="tab"
-              aria-selected={i === selectedIndex}
-              aria-label={`Slide ${i + 1}`}
-              onClick={() => emblaApi?.scrollTo(i)}
-              className="group relative h-1 rounded-full overflow-hidden transition-all duration-300"
-              style={{ width: i === selectedIndex ? 32 : 16 }}
+        {/* Now playing + Dots */}
+        <div className="mt-6 flex flex-col items-center gap-4">
+          <AnimatePresence mode="wait">
+            <motion.p
+              key={selectedIndex}
+              initial={{ opacity: 0, y: 6 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -6 }}
+              transition={{ duration: 0.28, ease: "easeOut" }}
+              className="text-xs tracking-widest text-[#E8E2D5]/40 uppercase"
             >
-              <span className="absolute inset-0 bg-white/20 rounded-full" />
-              {i === selectedIndex && (
-                <motion.span
-                  layoutId="carousel-dot"
-                  className="absolute inset-0 bg-[#E8E2D5] rounded-full"
-                />
-              )}
-            </button>
-          ))}
+              {slides[selectedIndex].collection}
+            </motion.p>
+          </AnimatePresence>
+
+          <div className="flex items-center justify-center gap-2" role="tablist">
+            {slides.map((_, i) => (
+              <button
+                key={i}
+                role="tab"
+                aria-selected={i === selectedIndex}
+                aria-label={`Slide ${i + 1}`}
+                onClick={() => emblaApi?.scrollTo(i)}
+                className="group relative h-1 rounded-full overflow-hidden transition-all duration-300"
+                style={{ width: i === selectedIndex ? 32 : 16 }}
+              >
+                <span className="absolute inset-0 bg-white/20 rounded-full" />
+                {i === selectedIndex && (
+                  <motion.span
+                    layoutId="carousel-dot"
+                    className="absolute inset-0 bg-[#E8E2D5] rounded-full"
+                  />
+                )}
+              </button>
+            ))}
+          </div>
         </div>
       </div>
     </section>

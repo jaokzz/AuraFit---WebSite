@@ -7,6 +7,7 @@ import { Collections } from "@/components/sections/Collections"
 import { ProductGrid } from "@/components/sections/ProductGrid"
 import { AboutFounders } from "@/components/sections/AboutFounders"
 import { Footer } from "@/components/sections/Footer"
+import { ManifestoSection } from "@/components/sections/ManifestoSection"
 import { SITE_URL, SITE_NAME, SITE_DESCRIPTION } from "@/lib/constants"
 
 export const metadata: Metadata = {
@@ -23,6 +24,7 @@ export default function HomePage() {
       <main id="main-content">
         <Hero />
         <BrandPartners />
+        <ManifestoSection />
         <Collections />
         <ProductGrid />
         <AboutFounders />

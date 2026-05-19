@@ -17,7 +17,16 @@
       "Bash(curl -s -o /dev/null -w \"/sitemap.xml → %{http_code}\\\\n\" http://localhost:3000/sitemap.xml)",
       "Bash(curl -s -o /dev/null -w \"/produtos/legging-refugio → %{http_code}\\\\n\" http://localhost:3000/produtos/legging-refugio)",
       "Bash(./node_modules/.bin/tsc --noEmit)",
-      "WebFetch(domain:unsplash.com)"
+      "WebFetch(domain:unsplash.com)",
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Bash(npx next *)",
+      "Bash(node_modules/.bin/next dev *)",
+      "Bash(node_modules/.bin/next build *)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_evaluate",
+      "Bash(git config *)"
     ]
   }
 }
