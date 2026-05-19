@@ -1,6 +1,7 @@
 "use client"
 
 import { useRef, useEffect } from "react"
+import Image from "next/image"
 import Link from "next/link"
 import { motion, useScroll, useTransform, useMotionValue, useSpring } from "framer-motion"
 import { ArrowDown } from "lucide-react"
@@ -30,16 +31,10 @@ function MagneticLink({ href, children, className }: { href: string; children: R
     const r = ref.current!.getBoundingClientRect()
     const dx = e.clientX - (r.left + r.width / 2)
     const dy = e.clientY - (r.top + r.height / 2)
-    const dist = Math.sqrt(dx * dx + dy * dy)
-    if (dist < 90) {
+    if (Math.sqrt(dx * dx + dy * dy) < 90) {
       mx.set(dx * 0.32)
       my.set(dy * 0.32)
     }
-  }
-
-  const onMouseLeave = () => {
-    mx.set(0)
-    my.set(0)
   }
 
   return (
@@ -49,11 +44,9 @@ function MagneticLink({ href, children, className }: { href: string; children: R
       whileHover={{ scale: 1.04 }}
       whileTap={{ scale: 0.97 }}
       onMouseMove={onMouseMove}
-      onMouseLeave={onMouseLeave}
+      onMouseLeave={() => { mx.set(0); my.set(0) }}
     >
-      <Link href={href} className={className}>
-        {children}
-      </Link>
+      <Link href={href} className={className}>{children}</Link>
     </motion.div>
   )
 }
@@ -64,6 +57,7 @@ export function Hero() {
   const mouseTarget = useRef({ x: 0, y: 0 })
   const mouseCurrent = useRef({ x: 0, y: 0 })
   const mouseRaf = useRef<number>(0)
+  const rafActive = useRef(false)
 
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] })
   const imageY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"])
@@ -74,24 +68,35 @@ export function Hero() {
     const section = ref.current
     if (!section) return
 
+    const tick = () => {
+      const dx = mouseTarget.current.x - mouseCurrent.current.x
+      const dy = mouseTarget.current.y - mouseCurrent.current.y
+      mouseCurrent.current.x += dx * 0.06
+      mouseCurrent.current.y += dy * 0.06
+      if (bgRef.current) {
+        bgRef.current.style.transform = `translate(${mouseCurrent.current.x}px, ${mouseCurrent.current.y}px)`
+      }
+      // Keep looping until converged; then stop to save CPU
+      if (Math.abs(dx) > 0.05 || Math.abs(dy) > 0.05) {
+        mouseRaf.current = requestAnimationFrame(tick)
+      } else {
+        rafActive.current = false
+      }
+    }
+
     const onMove = (e: MouseEvent) => {
       const rect = section.getBoundingClientRect()
       mouseTarget.current = {
         x: ((e.clientX - rect.left) / rect.width - 0.5) * 30,
         y: ((e.clientY - rect.top) / rect.height - 0.5) * 30,
       }
-    }
-
-    const tick = () => {
-      mouseCurrent.current.x += (mouseTarget.current.x - mouseCurrent.current.x) * 0.06
-      mouseCurrent.current.y += (mouseTarget.current.y - mouseCurrent.current.y) * 0.06
-      if (bgRef.current) {
-        bgRef.current.style.transform = `translate(${mouseCurrent.current.x}px, ${mouseCurrent.current.y}px)`
+      // Start RAF only if not already running
+      if (!rafActive.current) {
+        rafActive.current = true
+        mouseRaf.current = requestAnimationFrame(tick)
       }
-      mouseRaf.current = requestAnimationFrame(tick)
     }
 
-    mouseRaf.current = requestAnimationFrame(tick)
     section.addEventListener("mousemove", onMove, { passive: true })
     return () => {
       section.removeEventListener("mousemove", onMove)
@@ -101,16 +106,24 @@ export function Hero() {
 
   return (
     <section ref={ref} className="relative h-screen min-h-[600px] overflow-hidden flex items-center justify-center">
+      {/* Scroll parallax wrapper */}
       <motion.div style={{ y: imageY }} className="absolute inset-0 -z-10 scale-110">
+        {/* Mouse parallax — only the image moves */}
         <div ref={bgRef} className="absolute inset-0">
-          <div
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-            style={{ backgroundImage: `url('${HERO_IMAGE}')` }}
+          <Image
+            src={HERO_IMAGE}
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-center"
           />
         </div>
+        {/* Overlay is outside bgRef so it doesn't follow the mouse */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#1F4035]/60 via-[#1F4035]/45 to-[#0D2D22]/80" />
       </motion.div>
 
+      {/* CSS particles */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
         {PARTICLES.map((p, i) => (
           <div
@@ -124,6 +137,7 @@ export function Hero() {
         ))}
       </div>
 
+      {/* Content */}
       <motion.div
         style={{ y: textY, opacity }}
         className="relative z-10 text-center px-4 max-w-4xl mx-auto"
@@ -182,6 +196,7 @@ export function Hero() {
         </motion.div>
       </motion.div>
 
+      {/* Scroll indicator */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}

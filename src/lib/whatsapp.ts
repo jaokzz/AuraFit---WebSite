@@ -10,15 +10,19 @@ export function generateWhatsAppLink(
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://aurafit.com.br"
   const productUrl = `${siteUrl}/produtos/${product.slug}`
 
-  const message = `Olá! Tenho interesse neste produto da Aura Fit ✨
+  const price = product.price.toFixed(2).replace(".", ",")
 
-📦 *Produto:* ${product.name}
-📏 *Tamanho:* ${size}
-🎨 *Cor:* ${color}
-💰 *Valor:* R$ ${product.price.toFixed(2).replace(".", ",")}
-🔗 *Link:* ${productUrl}
+  const message = `Olá! Tenho interesse em um produto da Aura Fit ✨
 
-Poderia verificar a disponibilidade?`
+*${product.name}*
+
+• Tamanho: *${size}*
+• Cor: *${color}*
+• Valor: *R$ ${price}*
+
+${productUrl}
+
+Poderia confirmar a disponibilidade?`
 
   return `https://wa.me/${ownerNumber}?text=${encodeURIComponent(message)}`
 }

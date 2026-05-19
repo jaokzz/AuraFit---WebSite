@@ -18,13 +18,12 @@ export function ProductCard({ product, index }: ProductCardProps) {
   const mainImage = product.images[0]
   const hoverImage = product.images[1] ?? product.images[0]
 
+  // Only preload the first 4 cards — below-the-fold cards use default lazy loading
+  const isAboveFold = index !== undefined && index < 4
+
   const slideX = index !== undefined ? (index % 2 === 0 ? -40 : 40) : 0
-  const initial = index !== undefined
-    ? { opacity: 0, x: slideX }
-    : { opacity: 0, y: 24 }
-  const animate = index !== undefined
-    ? { opacity: 1, x: 0 }
-    : { opacity: 1, y: 0 }
+  const initial = index !== undefined ? { opacity: 0, x: slideX } : { opacity: 0, y: 24 }
+  const animate = index !== undefined ? { opacity: 1, x: 0 } : { opacity: 1, y: 0 }
 
   return (
     <motion.article
@@ -39,23 +38,23 @@ export function ProductCard({ product, index }: ProductCardProps) {
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
       >
-        {/* Image */}
         <div className="relative aspect-[3/4] overflow-hidden rounded-xl bg-muted mb-3">
           <Image
             src={mainImage}
             alt={product.name}
             fill
             sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+            priority={isAboveFold}
             className={`object-cover transition-all duration-700 ease-out ${
               hovered ? "opacity-0 scale-105" : "opacity-100 scale-100"
             }`}
-            priority={product.featured}
           />
           <Image
             src={hoverImage}
             alt={`${product.name} — vista alternativa`}
             fill
             sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+            aria-hidden={!hovered}
             className={`object-cover transition-all duration-700 ease-out absolute inset-0 ${
               hovered ? "opacity-100 scale-100" : "opacity-0 scale-105"
             }`}
@@ -81,7 +80,7 @@ export function ProductCard({ product, index }: ProductCardProps) {
             )}
           </div>
 
-          {/* Verde hover overlay + CTA */}
+          {/* Hover overlay + CTA */}
           <motion.div
             initial={false}
             animate={{ opacity: hovered ? 1 : 0, y: hovered ? 0 : 8 }}
@@ -112,7 +111,6 @@ export function ProductCard({ product, index }: ProductCardProps) {
               </span>
             )}
           </div>
-          {/* Color dots */}
           <div className="flex items-center gap-1.5 pt-1">
             {product.colors.slice(0, 4).map((c) => (
               <div

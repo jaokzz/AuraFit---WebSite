@@ -7,6 +7,7 @@ export function CustomCursor() {
   const target = useRef({ x: -100, y: -100 })
   const current = useRef({ x: -100, y: -100 })
   const rafId = useRef<number>(0)
+  const moved = useRef(false) // dirty flag — only loop while position is unsettled
 
   useEffect(() => {
     if (typeof window === "undefined") return
@@ -17,8 +18,27 @@ export function CustomCursor() {
 
     document.body.classList.add("custom-cursor-active")
 
+    const tick = () => {
+      const dx = target.current.x - current.current.x
+      const dy = target.current.y - current.current.y
+      current.current.x += dx * 0.12
+      current.current.y += dy * 0.12
+      cursor.style.transform = `translate(${current.current.x}px, ${current.current.y}px) translate(-50%, -50%)`
+
+      // Stop looping once cursor has converged — saves 60fps idle CPU
+      if (Math.abs(dx) > 0.1 || Math.abs(dy) > 0.1) {
+        rafId.current = requestAnimationFrame(tick)
+      } else {
+        moved.current = false
+      }
+    }
+
     const onMove = (e: MouseEvent) => {
       target.current = { x: e.clientX, y: e.clientY }
+      if (!moved.current) {
+        moved.current = true
+        rafId.current = requestAnimationFrame(tick)
+      }
     }
 
     const onOver = (e: MouseEvent) => {
@@ -37,17 +57,9 @@ export function CustomCursor() {
       }
     }
 
-    const tick = () => {
-      current.current.x += (target.current.x - current.current.x) * 0.12
-      current.current.y += (target.current.y - current.current.y) * 0.12
-      cursor.style.transform = `translate(${current.current.x}px, ${current.current.y}px) translate(-50%, -50%)`
-      rafId.current = requestAnimationFrame(tick)
-    }
-
-    rafId.current = requestAnimationFrame(tick)
     document.addEventListener("mousemove", onMove, { passive: true })
-    document.addEventListener("mouseover", onOver)
-    document.addEventListener("mouseout", onOut)
+    document.addEventListener("mouseover", onOver, { passive: true })
+    document.addEventListener("mouseout", onOut, { passive: true })
 
     return () => {
       document.body.classList.remove("custom-cursor-active")

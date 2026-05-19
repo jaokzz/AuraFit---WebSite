@@ -43,21 +43,24 @@ void main(void){
 export function useShaderBackground() {
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const rafRef = useRef<number>(0)
-  const glRef = useRef<WebGL2RenderingContext | null>(null)
-  const progRef = useRef<WebGLProgram | null>(null)
-  const uRef = useRef<Record<string, WebGLUniformLocation | null>>({})
-  const mouseRef = useRef([0, 0])
-  const moveRef = useRef([0, 0])
+  const activeRef = useRef(true) // paused by IntersectionObserver when off-screen
 
   useEffect(() => {
     const canvas = canvasRef.current
     if (!canvas) return
 
-    const gl = canvas.getContext("webgl2")
-    if (!gl) return
-    glRef.current = gl
+    // Reduced DPR: shader is blurry by nature, lower res saves GPU cycles
+    const dpr = Math.min(1, 0.5 * window.devicePixelRatio)
 
-    const dpr = Math.max(1, 0.5 * window.devicePixelRatio)
+    const gl = canvas.getContext("webgl2", {
+      alpha: false,
+      depth: false,
+      stencil: false,
+      antialias: false,
+      powerPreference: "high-performance",
+    })
+    if (!gl) return
+
     const resize = () => {
       canvas.width = window.innerWidth * dpr
       canvas.height = window.innerHeight * dpr
@@ -65,7 +68,6 @@ export function useShaderBackground() {
     }
     resize()
 
-    // Compile shaders
     const compile = (type: number, src: string) => {
       const s = gl.createShader(type)!
       gl.shaderSource(s, src)
@@ -79,12 +81,10 @@ in vec4 position;
 void main(){gl_Position=position;}`)
 
     const frag = compile(gl.FRAGMENT_SHADER, SHADER_SRC)
-
     const prog = gl.createProgram()!
     gl.attachShader(prog, vert)
     gl.attachShader(prog, frag)
     gl.linkProgram(prog)
-    progRef.current = prog
 
     const buf = gl.createBuffer()
     gl.bindBuffer(gl.ARRAY_BUFFER, buf)
@@ -93,7 +93,7 @@ void main(){gl_Position=position;}`)
     gl.enableVertexAttribArray(pos)
     gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0)
 
-    uRef.current = {
+    const u = {
       resolution: gl.getUniformLocation(prog, "resolution"),
       time: gl.getUniformLocation(prog, "time"),
       move: gl.getUniformLocation(prog, "move"),
@@ -102,32 +102,46 @@ void main(){gl_Position=position;}`)
       pointers: gl.getUniformLocation(prog, "pointers"),
     }
 
-    // Mouse tracking
+    const mouseRef = { x: 0, y: 0 }
     const onMove = (e: MouseEvent) => {
-      moveRef.current = [e.movementX, e.movementY]
-      mouseRef.current = [e.clientX * dpr, canvas.height - e.clientY * dpr]
+      mouseRef.x = e.clientX * dpr
+      mouseRef.y = canvas.height - e.clientY * dpr
     }
     canvas.addEventListener("mousemove", onMove, { passive: true })
 
     const loop = (now: number) => {
+      if (!activeRef.current) return // paused — don't reschedule
       gl.useProgram(prog)
-      gl.uniform2f(uRef.current.resolution, canvas.width, canvas.height)
-      gl.uniform1f(uRef.current.time, now * 1e-3)
-      gl.uniform2f(uRef.current.move, ...moveRef.current as [number, number])
-      gl.uniform2f(uRef.current.touch, ...mouseRef.current as [number, number])
-      gl.uniform1i(uRef.current.pointerCount, 0)
-      gl.uniform2fv(uRef.current.pointers, [0, 0])
+      gl.uniform2f(u.resolution, canvas.width, canvas.height)
+      gl.uniform1f(u.time, now * 1e-3)
+      gl.uniform2f(u.move, 0, 0)
+      gl.uniform2f(u.touch, mouseRef.x, mouseRef.y)
+      gl.uniform1i(u.pointerCount, 0)
+      gl.uniform2fv(u.pointers, [0, 0])
       gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4)
-      moveRef.current = [0, 0]
       rafRef.current = requestAnimationFrame(loop)
     }
     rafRef.current = requestAnimationFrame(loop)
 
-    window.addEventListener("resize", resize)
+    // Pause rendering when section is scrolled out of view
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        activeRef.current = entry.isIntersecting
+        if (entry.isIntersecting) {
+          // Resume loop
+          rafRef.current = requestAnimationFrame(loop)
+        }
+      },
+      { threshold: 0 }
+    )
+    observer.observe(canvas)
+
+    window.addEventListener("resize", resize, { passive: true })
     return () => {
       window.removeEventListener("resize", resize)
       canvas.removeEventListener("mousemove", onMove)
       cancelAnimationFrame(rafRef.current)
+      observer.disconnect()
       gl.deleteProgram(prog)
     }
   }, [])

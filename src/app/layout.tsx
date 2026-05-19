@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next"
-import { geistSans, geistMono, cormorant, dancingScript } from "@/lib/fonts"
+import { geistSans, cormorant, dancingScript } from "@/lib/fonts"
 import { Providers } from "@/components/providers"
 import { SITE_NAME, SITE_DESCRIPTION, SITE_URL } from "@/lib/constants"
 import "./globals.css"
@@ -45,7 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="pt-BR"
-      className={`${geistSans.variable} ${geistMono.variable} ${cormorant.variable} ${dancingScript.variable} h-full`}
+      className={`${geistSans.variable} ${cormorant.variable} ${dancingScript.variable} h-full`}
       suppressHydrationWarning
     >
       <body className="min-h-full antialiased bg-background text-foreground">
