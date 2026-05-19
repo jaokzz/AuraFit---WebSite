@@ -19,14 +19,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const product = getProductBySlug(slug)
   if (!product) return {}
 
+  const productUrl = `${SITE_URL}/produtos/${product.slug}`
+
   return {
     title: product.name,
     description: product.shortDescription,
+    alternates: { canonical: productUrl },
     openGraph: {
       title: `${product.name} | ${SITE_NAME}`,
       description: product.shortDescription,
       images: [{ url: product.images[0], width: 800, height: 1000, alt: product.name }],
-      url: `${SITE_URL}/produtos/${product.slug}`,
+      url: productUrl,
     },
   }
 }

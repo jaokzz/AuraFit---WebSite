@@ -51,10 +51,10 @@ export function ProductCard({ product, index }: ProductCardProps) {
           />
           <Image
             src={hoverImage}
-            alt={`${product.name} — vista alternativa`}
+            alt=""
             fill
             sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-            aria-hidden={!hovered}
+            aria-hidden={true}
             className={`object-cover transition-all duration-700 ease-out absolute inset-0 ${
               hovered ? "opacity-100 scale-100" : "opacity-0 scale-105"
             }`}

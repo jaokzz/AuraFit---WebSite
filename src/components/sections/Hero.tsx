@@ -101,6 +101,8 @@ export function Hero() {
     return () => {
       section.removeEventListener("mousemove", onMove)
       cancelAnimationFrame(mouseRaf.current)
+      mouseRaf.current = 0
+      rafActive.current = false
     }
   }, [])
 

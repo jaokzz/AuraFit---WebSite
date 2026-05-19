@@ -6,7 +6,7 @@ import { motion } from "framer-motion"
 import { Logo } from "@/components/shared/Logo"
 import { InstagramIcon } from "@/components/shared/InstagramIcon"
 import { WhatsAppIcon } from "@/components/shared/WhatsAppIcon"
-import { INSTAGRAM, LOCATION, SITE_TAGLINE } from "@/lib/constants"
+import { INSTAGRAM, LOCATION, SITE_TAGLINE, CURRENT_YEAR } from "@/lib/constants"
 import { generateWhatsAppGeneral } from "@/lib/whatsapp"
 
 const EASE = [0.16, 1, 0.3, 1] as const
@@ -143,7 +143,7 @@ export function Footer() {
 
           <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-xs text-white/20">
-              © {new Date().getFullYear()} Aura Fit. Todos os direitos reservados.
+              © {CURRENT_YEAR} Aura Fit. Todos os direitos reservados.
             </p>
             <p className="text-xs text-white/15">{LOCATION}</p>
           </div>
