@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --yes)",
+      "Read(//Users/jaokkj/.nvm/versions/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//opt/homebrew/**)",
+      "Read(//Users/jaokkj/**)",
+      "Bash(curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh)",
+      "Bash(bash)",
+      "Bash(ln -sf \"/Users/jaokkj/Apps:Sites/AuraFit - WebSite\" /tmp/aurafit)",
+      "Bash(curl -s -o /dev/null -w \"/ → %{http_code}\\\\n\" http://localhost:3000)",
+      "Bash(curl -s -o /dev/null -w \"/produtos → %{http_code}\\\\n\" http://localhost:3000/produtos)",
+      "Bash(curl -s -o /dev/null -w \"/produtos/top-vanilla-ice → %{http_code}\\\\n\" http://localhost:3000/produtos/top-vanilla-ice)",
+      "Bash(curl -s -o /dev/null -w \"/produtos/jaqueta-refugio → %{http_code}\\\\n\" http://localhost:3000/produtos/jaqueta-refugio)",
+      "Bash(curl -s -o /dev/null -w \"/sobre → %{http_code}\\\\n\" http://localhost:3000/sobre)",
+      "Bash(curl -s -o /dev/null -w \"/sitemap.xml → %{http_code}\\\\n\" http://localhost:3000/sitemap.xml)",
+      "Bash(curl -s -o /dev/null -w \"/produtos/legging-refugio → %{http_code}\\\\n\" http://localhost:3000/produtos/legging-refugio)",
+      "Bash(./node_modules/.bin/tsc --noEmit)",
+      "WebFetch(domain:unsplash.com)"
+    ]
+  }
+}
