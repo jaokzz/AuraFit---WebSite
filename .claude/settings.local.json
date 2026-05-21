@@ -26,7 +26,10 @@
       "mcp__playwright__browser_navigate",
       "mcp__playwright__browser_take_screenshot",
       "mcp__playwright__browser_evaluate",
-      "Bash(git config *)"
+      "Bash(git config *)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); deps={**d.get\\('dependencies',{}\\), **d.get\\('devDependencies',{}\\)}; [print\\(k,v\\) for k,v in sorted\\(deps.items\\(\\)\\)]\")",
+      "Bash(sed -n '63,70p' src/components/sections/Footer.tsx)",
+      "Bash(sed -n '75,92p' src/components/shared/Navbar.tsx)"
     ]
   }
 }

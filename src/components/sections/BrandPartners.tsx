@@ -97,12 +97,7 @@ export function BrandPartners() {
                   width={160}
                   height={64}
                   className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
-                  style={{
-                    height: 64,
-                    width: "auto",
-                    objectFit: "contain",
-                    mixBlendMode: "multiply",
-                  }}
+                  style={{ height: 64, width: "auto", objectFit: "contain", mixBlendMode: "multiply" }}
                 />
               </div>
             ))}

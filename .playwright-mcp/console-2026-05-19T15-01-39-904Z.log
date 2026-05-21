@@ -1,0 +1,441 @@
+[   12011ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://accounts.google.com/gsi/client:84
+[   12055ms] [ERROR] Not signed in with the identity provider. @ https://chatgpt.com/:0
+[   12537ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with AbortError: signal is aborted without reason @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[   12861ms] [ERROR] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[   16314ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ https://accounts.google.com/v3/signin/identifier?opparams=%253Faudience%253D799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com&dsh=S472127537%3A1779202915474964&client_id=799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com&nonce=KKOTDOPeDbTeLh0irkEo&o2v=2&redirect_uri=https%3A%2F%2Fauth.openai.com%2Fapi%2Faccounts%2Fcallback%2Fgoogle&response_type=code&scope=openid+profile+email&service=lso&state=61710693-dcb5-4df4-80d9-4b409bbddb55&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPxQWLY_KxKs3QTBe5TBSKxvhHnEL5fZU81zV29bmv0wVVxrGS8Gb7Rd24nOLpVBVzd80ayzh2lf8AqfsZyoFCuZELDd_3kf1qJgnbeWUoeFS30S4xHOadzIbm9xQ_Nbck7c4nFKqx49fh5A8ViWoACwUApRimcAX4mDR5Ag4GGOcD1uelh2WlMU7apGsNqGiz7YqBHWKxHK_po2U1qWyEY0Qo27jcoAp14wPP618P81rNW4x5y7a42ENY-_Cp1CI6NBJAeV8wTsKPxJF_kIUev6HEN8U0Y2LviPcpx3nnapLGDlVQunW_dSTiiHGMHPth_zbZ-Od5teL1FQuWLvzZunhPQYSC6ef1C8XnCfilQO4ricQmLcgwQODrIfJ-5r_Q2i6Hkp-nE1cIHeFAhPnbnZuYOT9aF_CIdADg9alXl9kKrX6C8bMgd5fNaKekVhQI43sOEaeCXdfLeFtPQT9BffexQAg%26flowName%3DGeneralOAuthFlow%26as%3DS472127537%253A1779202915474964%26client_id%3D799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&app_domain=https%3A%2F%2Fauth.openai.com&rart=ANgoxcdvXS_SRUIM6UME7yDOotb5Pa4FcGWxj4814BDPOPKw96SpQLT3FyTGgnRjWU3Y2WHicE-ubg_nV7LS_tuK5RbR77W-zEgaykfIdHe9xYaDvZcm96c:0
+[   16319ms] [LOG] %c%s color: red; background: yellow; font-size: 24px; WARNING! @ https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.alsf3k9Xrdw.es5.O/am=iW8AAACE4hwhA4D__38DAAggiA74ngVoAoQMAAAAAAAAAABYAAAAjQ/d=1/excm=_b,_tp,identifierview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlG0OGzayDZJThcAzx5Hl_apipiuGw/dti=1/m=_b,_tp:545
+[   16319ms] [LOG] %c%s font-size: 18px; Using this console may allow attackers to impersonate you and steal your information using an attack called Self-XSS.
+Do not enter or paste code that you do not understand. @ https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.alsf3k9Xrdw.es5.O/am=iW8AAACE4hwhA4D__38DAAggiA74ngVoAoQMAAAAAAAAAABYAAAAjQ/d=1/excm=_b,_tp,identifierview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlG0OGzayDZJThcAzx5Hl_apipiuGw/dti=1/m=_b,_tp:545
+[   36513ms] [WARNING] Datadog Browser SDK: Customer data exceeds the recommended 3KiB threshold. More details: https://docs.datadoghq.com/real_user_monitoring/browser/troubleshooting/#customer-data-exceeds-the-recommended-threshold-warning @ https://auth-cdn.oaistatic.com/assets/datadog-BTgRrIvw.js:6
+[   40961ms] [ERROR] Failed to load resource: the server responded with a status of 409 () @ https://auth.openai.com/api/accounts/push-auth/devices/on-login:0
+[   67822ms] [WARNING] The resource https://chatgpt.com/cdn/assets-experimental/conversation-small-j9zth6cj.css was preloaded using link preload in Early Hints but not used within a few seconds from the window's load event. @ https://chatgpt.com/:0
+[   67822ms] [WARNING] The resource https://chatgpt.com/cdn/assets-experimental/root-m75jq29i.css was preloaded using link preload in Early Hints but not used within a few seconds from the window's load event. @ https://chatgpt.com/:0
+[   76292ms] [WARNING] The ScriptProcessorNode is deprecated. Use AudioWorkletNode instead. (https://bit.ly/audio-worklet) @ https://chatgpt.com/cdn/assets/f6a9ca70-oxzrwkeaelupq33f.js:0
+[   76717ms] [WARNING] The `beforetoggle` event handler for a popover triggered another popover to be shown or hidden. Or a `loseinterest` event handler was cancelled. This is not recommended. @ https://chatgpt.com/cdn/assets/conversation-small-jtq6eoppdmgb8j5y.js:38
+[ 9161211ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[19163369ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[24962591ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[24998285ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/conversations?offset=0&limit=28&order=updated&is_archived=false&is_starred=false:0
+[24998288ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[24998289ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[25005589ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779227905481&sid=4153689d-a5d2-4975-bbcd-94459ffcce29&ec=6&gz=1:0
+[25006100ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779227905996&sid=4153689d-a5d2-4975-bbcd-94459ffcce29&ec=6&gz=1:0
+[25008113ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779227908008&sid=4153689d-a5d2-4975-bbcd-94459ffcce29&ec=6&gz=1:0
+[25013376ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://chatgpt.com/backend-api/conversations?offset=0&limit=28&order=updated&is_archived=false&is_starred=false:0
+[25013377ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[33255654ms] [ERROR] Failed to load resource: net::ERR_TIMED_OUT @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[34764226ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D9e2bef64-0c4d-4126-8973-f4197805a35a:0
+[34764417ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D3d7d46d5-3fa2-4791-b8cd-55cc8e8ad283:0
+[34765423ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D4e6a4b65-14d1-4c0a-9da9-70902c508117:0
+[34765425ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Da05ef97a-064a-46b7-8e3e-6f780ac54cda:0
+[34767296ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[34767303ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"ws","metric":"pubsub.fe…,"value":2}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[34767436ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dc6014ccc-9f11-49a3-aa10-f603bbfaab57:0
+[34767438ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Db248b489-b04b-4a2a-9918-4eaccbf68dc3:0
+[34771449ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D5554a7d1-e5c2-4576-91fd-d9fe6bef3dc7:0
+[34771452ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D44d4fba5-3cb5-45b8-99ab-89bf83e1b2c1:0
+[34820294ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dece106ca-86c5-40db-9c39-f923722d377e:0
+[34820299ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D3b7e0d4f-028e-4770-ad68-b5c1e0806dbd:0
+[34823999ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[34841584ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Ddd02362c-2080-4c90-9e8e-67ee4b9e7980:0
+[34841587ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D98ac956a-c574-4141-a61a-3d08f0c597f1:0
+[34843428ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[34843429ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":1}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[35014029ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/statsc/flush:0
+[35014030ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"ws","metric":"pubsub.fe…,"value":1}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[35014034ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D4a8972cc-ca65-4221-be19-2c41b1d19883:0
+[35014082ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dc526eadd-06f2-4514-be8e-bcba20197c8a:0
+[35019648ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Db257e15b-a503-4e0d-b50d-98bf0e2d6a83:0
+[35019652ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D72d38455-2eb6-47f3-ae4a-170001959412:0
+[35020661ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D7ac4c16b-2f74-461a-9ffc-3ed33771c442:0
+[35020664ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D36b74841-e329-43c9-ae96-87b1c72345e8:0
+[35022672ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dd3b1c03e-f608-4700-8896-bd175a4299ca:0
+[35022675ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D57ffc1ed-47c7-4c8d-b0bd-f44e26349567:0
+[35932067ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779238831963&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1:0
+[35932069ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D9a83c433-c5e5-4ba8-b55f-5dc63bf4b81a:0
+[35932073ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3De0bc0f9f-6d04-447a-a52f-4fae690dd08c:0
+[35932577ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779238832475&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1:0
+[35933652ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[35934587ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779238834483&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1:0
+[36895887ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779239795782&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1:0
+[36895889ms] [ERROR]  ERROR  [Statsig] A networking error occurred during POST request to https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779239795782&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1. TypeError: Failed to fetch TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at aie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72101)
+    at iie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72034)
+    at e.default.<anonymous> (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:130108)
+    at Generator.next (<anonymous>)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127532
+    at new Promise (<anonymous>)
+    at t (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127332)
+    at e.default._sendRequest (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:129323)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:160434 @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[36895896ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779239795795&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1:0
+[36896404ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779239796301&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1:0
+[36896872ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D98367bbb-1d61-41db-af86-128488b25ebb:0
+[36896876ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D3f8cb0a4-94a5-4aef-9655-3fd2e9a61188:0
+[36898417ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779239798313&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1:0
+[37649448ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240549347&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1:0
+[37649449ms] [ERROR]  ERROR  [Statsig] A networking error occurred during POST request to https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240549347&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1. TypeError: Failed to fetch TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at aie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72101)
+    at iie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72034)
+    at e.default.<anonymous> (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:130108)
+    at Generator.next (<anonymous>)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127532
+    at new Promise (<anonymous>)
+    at t (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127332)
+    at e.default._sendRequest (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:129323)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:160434 @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[37649455ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240549354&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=7&gz=1:0
+[37709465ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240609360&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=6&gz=1:0
+[37709973ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240609870&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=6&gz=1:0
+[37711982ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240611879&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=6&gz=1:0
+[37770921ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240670816&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=6&gz=1:0
+[37770921ms] [ERROR]  ERROR  [Statsig] A networking error occurred during POST request to https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240670816&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=6&gz=1. TypeError: Failed to fetch TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at aie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72101)
+    at iie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72034)
+    at e.default.<anonymous> (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:130108)
+    at Generator.next (<anonymous>)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127532
+    at new Promise (<anonymous>)
+    at t (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127332)
+    at e.default._sendRequest (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:129323)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:160434 @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[37770929ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240670828&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=6&gz=1:0
+[37771437ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240671335&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=6&gz=1:0
+[37773446ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240673344&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=6&gz=1:0
+[37774562ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[37816970ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240716865&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=6&gz=1:0
+[37816970ms] [ERROR]  ERROR  [Statsig] A networking error occurred during POST request to https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779240716865&sid=9d031b8f-c47c-4cfe-8012-04d715e7bd90&ec=6&gz=1. TypeError: Failed to fetch TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at aie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72101)
+    at iie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72034)
+    at e.default.<anonymous> (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:130108)
+    at Generator.next (<anonymous>)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127532
+    at new Promise (<anonymous>)
+    at t (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127332)
+    at e.default._sendRequest (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:129323)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:160434 @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[37822058ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[49110533ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[62573503ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[66442829ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[66551426ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/conversations?offset=0&limit=28&order=updated&is_archived=false&is_starred=false:0
+[66551428ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[66551432ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[67501299ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779270401101&sid=603f116c-9fa9-4dfb-9b12-fc93d23d0d37&ec=6&gz=1:0
+[67502352ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779270401707&sid=603f116c-9fa9-4dfb-9b12-fc93d23d0d37&ec=6&gz=1:0
+[80574973ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[80580640ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[81596207ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[82554108ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[83952331ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D1af1c675-38a5-4612-ba87-f205414262f3:0
+[83952334ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D3ec0a8a4-9060-4d7c-8ec9-e1454b822fe6:0
+[83952996ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[83953340ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D8494c126-dbc3-4d77-982e-7c9e3622bc80:0
+[83953343ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dbb8f06f8-a2a7-4772-9c7c-fcc0bced17a6:0
+[83955349ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dbca91498-ff94-4788-b21b-bd6660128ae9:0
+[83955351ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dc3c32cf9-296c-47e7-bce7-7283530a2dbb:0
+[84996831ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[84996831ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"ws","metric":"pubsub.fe…,"value":4}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[85000087ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D45584efd-2530-42e7-a917-282d8f9757ab:0
+[85000090ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D059aeb92-c7f4-4fc8-aefc-14552a10c10b:0
+[86124365ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D3e1e8e3a-9de5-42f2-b29c-6915bfb60077:0
+[86124369ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D78bf8b77-f581-4c40-a6c3-bad1224fe540:0
+[86129090ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[87509775ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dfce1547c-6a61-433e-9739-92a723846c63:0
+[87509778ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D5ea7517d-1df1-498e-9042-d7c4231c5d8a:0
+[87512508ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[87512508ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"ws","metric":"pubsub.fe…,"value":3}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[87523420ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[87783601ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[87798263ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Df276d544-da25-4411-a33b-385ed2abe2e2:0
+[87798266ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D848b2915-c3e0-4366-a0d1-2350e6ded5b0:0
+[87798986ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[87798987ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"ws","metric":"pubsub.fe…,"value":4}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[87826565ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[87828996ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[87828996ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"ws","metric":"pubsub.fe…,"value":5}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[87839892ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[87858281ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dae8696b7-662e-43a2-be0a-0d88bea71dd1:0
+[87858284ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D77cd81cf-6bad-4400-b624-1903027b5b8c:0
+[87859005ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[87859006ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":6}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[87889014ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[87889014ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":6}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[87891000ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[87899902ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[87918296ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D070d0c67-680c-4da5-9a07-2089fd62dfb8:0
+[87918300ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D320aa6b8-f368-4302-9d75-e65b055cfa28:0
+[87919021ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[87919021ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"ws","metric":"pubsub.fe…,"value":6}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[87949031ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[87949031ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":7}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[87959907ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[87978310ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D4f935232-d7d7-4314-a953-645075e4b085:0
+[87978314ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dc91cb4ee-e996-4dce-a794-065a27929d2a:0
+[87979040ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[87979040ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":7}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[87987647ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[88009050ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[88009050ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"ws","metric":"pubsub.fe…,"value":7}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[88019912ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[88038320ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dfba49d64-4c5d-45f3-aa1f-41a01052f2f6:0
+[88038323ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D435f26f1-35eb-499a-9ec2-448fad0865bf:0
+[88039059ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[88039059ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":8}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[88079918ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[88098330ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D2bfc8231-52c4-40af-b77b-fc9e2ab7af7a:0
+[88098333ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D79cd7a4b-b539-4efc-9f6d-2577a27a1767:0
+[88132611ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[88139921ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[88370629ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D14ff6d62-e1c3-4c1d-b660-288eb8b9335c:0
+[88370632ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dffbd1a2f-2d0c-4bc8-817e-e4924dbc98d1:0
+[88374907ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[88374907ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"ws","metric":"pubsub.fe…,"value":1}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[88404917ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[88404918ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":1}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[88412212ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[88430642ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D7d98b603-ce2a-4dbd-b45d-74b5d494397d:0
+[88430646ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D0fee15e4-0346-43c9-a0e6-5b8c200560fe:0
+[88434927ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[88434928ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":1}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[90143813ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[90143813ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":1}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[90151006ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[96633618ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Db26c38f0-e45d-4a1a-bece-2a82a911d166:0
+[96633620ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dba3f6619-3e09-437a-8e0f-285acfd3ee09:0
+[97620664ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[97620664ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":1}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[102332546ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[102332547ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":1}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[102981453ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[104968111ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3De2903864-605c-4c8c-81ca-59dfe3635176:0
+[104968114ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D6a5c573e-4689-4ee2-b05a-8475ecc9c686:0
+[106001154ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[106001155ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":1}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[106547020ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/celsius/ws/user:0
+[107408916ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[107408916ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"ws","metric":"pubsub.fe…,"value":1}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[107413824ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[107659407ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dda26a26e-0943-4771-ad5a-1e1bb9ed3375:0
+[107659408ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D07186c93-cddf-4a91-ae0c-38cd58e896d7:0
+[107659409ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D889454b6-a34c-4b5e-8733-cc0fce015548:0
+[107659410ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D72acf378-8826-448b-ae9d-973c7337791c:0
+[107659411ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D2f48bf26-8456-4591-a228-2c28cc53f46d:0
+[107659412ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D3ed35856-ee49-438f-b1d8-16e3f2187e6f:0
+[107659412ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dd1e23443-8b5b-4373-be07-85039b595e1d:0
+[107659413ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779310558851&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[107659614ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D5a02a8ca-8bc4-47a8-af8f-a6af3d7ac23f:0
+[107659636ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D93faafd9-5863-481b-9aed-040d0ec26a2b:0
+[107659637ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D8ee6c149-1ae5-4914-a687-8d3fe5e345f7:0
+[107659637ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D28082064-18a3-48cb-b73f-8f01a8b7ce52:0
+[107659637ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D64fbd704-30b3-409b-81c4-e6d33b2c81c5:0
+[107659638ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Dc7840c23-7632-48b4-bf7a-84625ed46e8b:0
+[107659639ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D93e0da37-4e02-4c7e-a8c8-6535220a293a:0
+[107659923ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779310559820&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[107660648ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D04985c3c-8e3d-41ac-9cfb-2e914c6fa39f:0
+[107660650ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D13cabd4e-97f6-4bf3-a611-0e8a197d8c7f:0
+[107661930ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779310561829&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[107662272ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[107662272ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":2}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[107662657ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Daeb39ae7-974e-4fe4-b726-0a03310af061:0
+[107662661ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Db1e24ccb-30c8-4c06-8983-a96b85caec2c:0
+[107666440ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779310566337&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[107666441ms] [ERROR]  ERROR  [Statsig] A networking error occurred during POST request to https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779310566337&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1. TypeError: Failed to fetch TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at aie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72101)
+    at iie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72034)
+    at e.default.<anonymous> (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:130108)
+    at Generator.next (<anonymous>)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127532
+    at new Promise (<anonymous>)
+    at t (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127332)
+    at e.default._sendRequest (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:129323)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:160434 @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[107666667ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D1cf7d34f-b3e8-436a-89cd-ea4ab7ebfbeb:0
+[107666669ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D652734de-23c8-49b0-be1b-12688e6cfb8d:0
+[107674679ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D2ad8211b-fe24-4f3d-beae-3769109642aa:0
+[107674682ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3De05652c8-0dc7-48ca-9780-345b5e4f0646:0
+[108592123ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779311491939&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[108592633ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779311492529&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[108594642ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779311494538&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[109649907ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779312549804&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[109649908ms] [ERROR]  ERROR  [Statsig] A networking error occurred during POST request to https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779312549804&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1. TypeError: Failed to fetch TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at aie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72101)
+    at iie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72034)
+    at e.default.<anonymous> (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:130108)
+    at Generator.next (<anonymous>)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127532
+    at new Promise (<anonymous>)
+    at t (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127332)
+    at e.default._sendRequest (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:129323)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:160434 @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[109649915ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779312549814&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[109650001ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D4d7906d8-afe2-4006-82f1-2d7ebd6d276b:0
+[109650004ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Ddc4564bc-9068-464d-87c0-890819c65e48:0
+[109650422ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779312550319&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[109651594ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/statsc/flush:0
+[109651594ms] [ERROR] TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at Zae.postMetrics (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48652)
+    at https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:3:48043 {json: {"counters":[{"namespace":"internal","metric":"pos…,"value":2}],"histograms":[],"client_type":"web"}} @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[109652432ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779312552328&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[110672681ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779313572575&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[110672681ms] [ERROR]  ERROR  [Statsig] A networking error occurred during POST request to https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779313572575&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1. TypeError: Failed to fetch TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at aie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72101)
+    at iie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72034)
+    at e.default.<anonymous> (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:130108)
+    at Generator.next (<anonymous>)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127532
+    at new Promise (<anonymous>)
+    at t (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127332)
+    at e.default._sendRequest (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:129323)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:160434 @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[110672687ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779313572587&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[110673196ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779313573092&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[110674475ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[110927421ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779313827319&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[110931931ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779313831826&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[110931931ms] [ERROR]  ERROR  [Statsig] A networking error occurred during POST request to https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779313831826&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1. TypeError: Failed to fetch TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at aie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72101)
+    at iie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72034)
+    at e.default.<anonymous> (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:130108)
+    at Generator.next (<anonymous>)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127532
+    at new Promise (<anonymous>)
+    at t (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127332)
+    at e.default._sendRequest (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:129323)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:160434 @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[110931938ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779313831838&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[110932446ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779313832343&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[111265432ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779314165329&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[111269945ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779314169838&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[111269945ms] [ERROR]  ERROR  [Statsig] A networking error occurred during POST request to https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779314169838&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1. TypeError: Failed to fetch TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at aie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72101)
+    at iie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72034)
+    at e.default.<anonymous> (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:130108)
+    at Generator.next (<anonymous>)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127532
+    at new Promise (<anonymous>)
+    at t (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127332)
+    at e.default._sendRequest (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:129323)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:160434 @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[111269952ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779314169851&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[111270462ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779314170358&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[111272474ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779314172369&sid=a21dce4d-447b-48e5-897c-87137bf8e3ea&ec=6&gz=1:0
+[112603000ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[115040760ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[115096321ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[115156327ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[119055790ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3De5a44600-531f-407c-8bdb-2cd176d64b4b:0
+[119055793ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D09a46b6a-dd46-4c3e-ada5-7deaba7f9bbb:0
+[119056801ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3De983461f-bb4d-466e-a3aa-51603e538749:0
+[119056804ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3Db36ae084-db04-4fcb-b035-9638b43fc2e2:0
+[122808733ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[124683191ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[124683192ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/conversations?offset=0&limit=28&order=updated&is_archived=false&is_starred=false:0
+[124683193ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[124815090ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779327714232&sid=e6231fec-fb7a-4e6f-b68d-1b0f25ee7566&ec=6&gz=1:0
+[124815599ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779327715497&sid=e6231fec-fb7a-4e6f-b68d-1b0f25ee7566&ec=6&gz=1:0
+[124817608ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779327717505&sid=e6231fec-fb7a-4e6f-b68d-1b0f25ee7566&ec=6&gz=1:0
+[124822115ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779327722013&sid=e6231fec-fb7a-4e6f-b68d-1b0f25ee7566&ec=6&gz=1:0
+[124822115ms] [ERROR]  ERROR  [Statsig] A networking error occurred during POST request to https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779327722013&sid=e6231fec-fb7a-4e6f-b68d-1b0f25ee7566&ec=6&gz=1. TypeError: Failed to fetch TypeError: Failed to fetch
+    at o (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:59:3287)
+    at aie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72101)
+    at iie (https://chatgpt.com/cdn/assets/4813494d-ramzk1qd0g266n15.js:2:72034)
+    at e.default.<anonymous> (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:130108)
+    at Generator.next (<anonymous>)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127532
+    at new Promise (<anonymous>)
+    at t (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:127332)
+    at e.default._sendRequest (https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:129323)
+    at https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:62:160434 @ https://chatgpt.com/cdn/assets/2340486e-itwnxde1kmxanlww.js:60
+[124823590ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[124823591ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/conversations?offset=0&limit=28&order=updated&is_archived=false&is_starred=false:0
+[124823592ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/aip/connectors/links/list_accessible:0
+[125773469ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779328672478&sid=e6231fec-fb7a-4e6f-b68d-1b0f25ee7566&ec=6&gz=1:0
+[125774478ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779328673875&sid=e6231fec-fb7a-4e6f-b68d-1b0f25ee7566&ec=6&gz=1:0
+[125776978ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/ces/v1/rgstr?k=client-nb0qtYlZuy2tCMN5s5ncnuIBCJncjRViT0IzFm7GqST&st=javascript-client&sv=3.32.6&t=1779328676386&sid=e6231fec-fb7a-4e6f-b68d-1b0f25ee7566&ec=6&gz=1:0
+[146869491ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[154898367ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://chatgpt.com/backend-api/sentinel/heartbeat:0
+[164107986ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://chatgpt.com/backend-api/sentinel/heartbeat:0

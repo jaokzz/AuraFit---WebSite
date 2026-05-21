@@ -1,0 +1,253 @@
+- generic [active] [ref=e1]:
+  - link "Ir ao conteúdo" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic:
+    - generic:
+      - generic: Aura Fit
+  - banner [ref=e3]:
+    - navigation "Navegação principal" [ref=e4]:
+      - link "Aura Fit — página inicial" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: Aura Fit
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Coleção" [ref=e9] [cursor=pointer]:
+            - /url: /produtos
+            - text: Coleção
+        - listitem [ref=e10]:
+          - link "Nossa história" [ref=e11] [cursor=pointer]:
+            - /url: /sobre
+            - text: Nossa história
+      - generic [ref=e12]:
+        - link "Instagram da Aura Fit" [ref=e13] [cursor=pointer]:
+          - /url: https://instagram.com/ld_aurafit
+          - img [ref=e14]
+        - link "WhatsApp da Aura Fit" [ref=e17] [cursor=pointer]:
+          - /url: https://wa.me/554991553143
+          - img [ref=e18]
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e26]:
+        - paragraph [ref=e27]: Moda fitness premium
+        - heading "Energia" [level=1] [ref=e29]
+        - heading "que veste" [level=1] [ref=e31]
+        - paragraph [ref=e32]: Do treino ao lifestyle — coleções que movem você.
+        - link "Explorar coleção" [ref=e35] [cursor=pointer]:
+          - /url: /produtos
+      - generic [ref=e36]:
+        - generic [ref=e37]: Rolar
+        - img [ref=e39]
+    - generic [ref=e41]:
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - paragraph [ref=e46]: MARCAS
+            - paragraph [ref=e47]: "&PARCEIRAS"
+          - generic: Parcerias
+        - paragraph [ref=e48]: Vestimos quem move o Brasil. Nossas peças são desenvolvidas com as melhores marcas do fitness nacional.
+      - generic [ref=e51]:
+        - img "Run More" [ref=e53]
+        - img "Live!" [ref=e55]
+        - img "Lupo" [ref=e57]
+        - img "Fila" [ref=e59]
+        - img "Under Armour" [ref=e61]
+        - img "Olympikus" [ref=e63]
+        - img "Adidas" [ref=e65]
+        - img "Run More" [ref=e67]
+        - img "Live!" [ref=e69]
+        - img "Lupo" [ref=e71]
+        - img "Fila" [ref=e73]
+        - img "Under Armour" [ref=e75]
+        - img "Olympikus" [ref=e77]
+        - img "Adidas" [ref=e79]
+    - generic [ref=e83]:
+      - paragraph [ref=e84]: Manifesto Aura Fit
+      - generic [ref=e85]:
+        - generic [ref=e87]: Feita
+        - generic [ref=e89]: pra
+        - generic [ref=e91]: te
+        - generic [ref=e93]: mover.
+      - paragraph [ref=e95]: Do treino à vida — isso é Aura Fit.
+      - link "Explorar coleção" [ref=e98] [cursor=pointer]:
+        - /url: /produtos
+    - generic [ref=e100]:
+      - generic [ref=e101]:
+        - paragraph [ref=e102]: Coleções
+        - heading "Para cada momento" [level=2] [ref=e103]
+      - generic [ref=e104]:
+        - link "Refúgio Inverno '26 Calor que abraça Refúgio Inverno '26 Ver peças →" [ref=e106] [cursor=pointer]:
+          - /url: /produtos
+          - generic [ref=e107]:
+            - img "Refúgio Inverno '26" [ref=e108]
+            - generic [ref=e110]:
+              - paragraph [ref=e111]: Calor que abraça
+              - heading "Refúgio Inverno '26" [level=3] [ref=e112]
+              - generic [ref=e113]: Ver peças →
+        - link "Vanilla Ice Neutros que dizem tudo Vanilla Ice Ver peças →" [ref=e115] [cursor=pointer]:
+          - /url: /produtos
+          - generic [ref=e116]:
+            - img "Vanilla Ice" [ref=e117]
+            - generic [ref=e119]:
+              - paragraph [ref=e120]: Neutros que dizem tudo
+              - heading "Vanilla Ice" [level=3] [ref=e121]
+              - generic [ref=e122]: Ver peças →
+        - link "Running Series Feito para voar Running Series Ver peças →" [ref=e124] [cursor=pointer]:
+          - /url: /produtos
+          - generic [ref=e125]:
+            - img "Running Series" [ref=e126]
+            - generic [ref=e128]:
+              - paragraph [ref=e129]: Feito para voar
+              - heading "Running Series" [level=3] [ref=e130]
+              - generic [ref=e131]: Ver peças →
+    - generic [ref=e133]:
+      - generic [ref=e134]:
+        - generic [ref=e135]:
+          - paragraph [ref=e136]: Mais vendidos
+          - heading "Favoritos da semana" [level=2] [ref=e137]
+        - link "Catálogo completo →" [ref=e138] [cursor=pointer]:
+          - /url: /produtos
+      - generic [ref=e139]:
+        - article [ref=e140]:
+          - link "Top Vanilla Ice Novo Oferta Ver produto tops Top Vanilla Ice R$ 189,90 R$ 229,90 Off-white Sage" [ref=e141] [cursor=pointer]:
+            - /url: /produtos/top-vanilla-ice
+            - generic [ref=e142]:
+              - img "Top Vanilla Ice" [ref=e143]
+              - img [ref=e144]
+              - generic [ref=e145]:
+                - generic [ref=e146]: Novo
+                - generic [ref=e147]: Oferta
+              - generic [ref=e149]: Ver produto
+            - generic [ref=e150]:
+              - paragraph [ref=e151]: tops
+              - heading "Top Vanilla Ice" [level=3] [ref=e152]
+              - generic [ref=e153]:
+                - generic [ref=e154]: R$ 189,90
+                - generic [ref=e155]: R$ 229,90
+              - generic [ref=e156]:
+                - generic "Off-white" [ref=e157]
+                - generic "Sage" [ref=e158]
+        - article [ref=e159]:
+          - link "Legging Refúgio Ver produto leggings Legging Refúgio R$ 259,90 Preto Off-white Floresta" [ref=e160] [cursor=pointer]:
+            - /url: /produtos/legging-refugio
+            - generic [ref=e161]:
+              - img "Legging Refúgio" [ref=e162]
+              - img [ref=e163]
+              - generic [ref=e165]: Ver produto
+            - generic [ref=e166]:
+              - paragraph [ref=e167]: leggings
+              - heading "Legging Refúgio" [level=3] [ref=e168]
+              - generic [ref=e170]: R$ 259,90
+              - generic [ref=e171]:
+                - generic "Preto" [ref=e172]
+                - generic "Off-white" [ref=e173]
+                - generic "Floresta" [ref=e174]
+        - article [ref=e175]:
+          - link "Cropped Energy Novo Ver produto tops Cropped Energy R$ 169,90 Verde Aura Preto Branco" [ref=e176] [cursor=pointer]:
+            - /url: /produtos/cropped-energy
+            - generic [ref=e177]:
+              - img "Cropped Energy" [ref=e178]
+              - img [ref=e179]
+              - generic [ref=e181]: Novo
+              - generic [ref=e183]: Ver produto
+            - generic [ref=e184]:
+              - paragraph [ref=e185]: tops
+              - heading "Cropped Energy" [level=3] [ref=e186]
+              - generic [ref=e188]: R$ 169,90
+              - generic [ref=e189]:
+                - generic "Verde Aura" [ref=e190]
+                - generic "Preto" [ref=e191]
+                - generic "Branco" [ref=e192]
+        - article [ref=e193]:
+          - link "Jaqueta Refúgio Ver produto jaquetas Jaqueta Refúgio R$ 489,90 Floresta Preto" [ref=e194] [cursor=pointer]:
+            - /url: /produtos/jaqueta-refugio
+            - generic [ref=e195]:
+              - img "Jaqueta Refúgio" [ref=e196]
+              - img [ref=e197]
+              - generic [ref=e199]: Ver produto
+            - generic [ref=e200]:
+              - paragraph [ref=e201]: jaquetas
+              - heading "Jaqueta Refúgio" [level=3] [ref=e202]
+              - generic [ref=e204]: R$ 489,90
+              - generic [ref=e205]:
+                - generic "Floresta" [ref=e206]
+                - generic "Preto" [ref=e207]
+        - article [ref=e208]:
+          - link "Calça Cargo Workout Ver produto leggings Calça Cargo Workout R$ 319,90 Verde Militar Preto" [ref=e209] [cursor=pointer]:
+            - /url: /produtos/calca-cargo-workout
+            - generic [ref=e210]:
+              - img "Calça Cargo Workout" [ref=e211]
+              - img [ref=e212]
+              - generic [ref=e214]: Ver produto
+            - generic [ref=e215]:
+              - paragraph [ref=e216]: leggings
+              - heading "Calça Cargo Workout" [level=3] [ref=e217]
+              - generic [ref=e219]: R$ 319,90
+              - generic [ref=e220]:
+                - generic "Verde Militar" [ref=e221]
+                - generic "Preto" [ref=e222]
+    - generic [ref=e225]:
+      - generic [ref=e226]:
+        - img "Fundadores da Aura Fit" [ref=e228]
+        - generic [ref=e231]:
+          - generic [ref=e232]:
+            - paragraph [ref=e233]: "0"
+            - paragraph [ref=e234]: Anos de história
+          - generic [ref=e235]:
+            - paragraph [ref=e236]: 0+
+            - paragraph [ref=e237]: Clientes felizes
+          - generic [ref=e238]:
+            - paragraph [ref=e239]: "0"
+            - paragraph [ref=e240]: Marcas parceiras
+      - generic [ref=e241]:
+        - paragraph [ref=e242]: Nossa história
+        - heading "Nascemos em Iporã do Oeste para conquistar o Brasil." [level=2] [ref=e243]
+        - blockquote [ref=e244]:
+          - paragraph [ref=e245]: “Acreditamos que roupa de treino deve te fazer sentir poderosa antes mesmo de chegar na academia.”
+        - paragraph [ref=e246]: A Aura Fit nasceu da vontade de unir moda e movimento. Desenvolvemos cada peça pensando em quem treina com intensidade, mas não abre mão do estilo. Do interior de Santa Catarina para o mundo.
+        - link "Conheça nossa história" [ref=e248] [cursor=pointer]:
+          - /url: /sobre
+  - contentinfo [ref=e249]:
+    - generic [ref=e251]:
+      - generic [ref=e252]:
+        - heading "Ficou com dúvidas?" [level=3] [ref=e253]
+        - paragraph [ref=e254]: Nossa equipe responde em minutos no WhatsApp.
+      - link "Falar no WhatsApp" [ref=e257] [cursor=pointer]:
+        - /url: https://wa.me/554991553143?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Aura%20Fit%20%E2%9C%A8
+        - img [ref=e258]
+        - text: Falar no WhatsApp
+    - generic [ref=e261]:
+      - generic [ref=e262]:
+        - generic [ref=e263]:
+          - link "Aura Fit — página inicial" [ref=e264] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e265]: Aura Fit
+          - paragraph [ref=e266]: Energia que veste ⚡ — Moda fitness premium do treino ao lifestyle.
+          - generic [ref=e267]:
+            - img [ref=e268]
+            - generic [ref=e271]: Iporã do Oeste - SC
+        - generic [ref=e272]:
+          - paragraph [ref=e273]: Navegação
+          - list [ref=e274]:
+            - listitem [ref=e275]:
+              - link "Coleção" [ref=e276] [cursor=pointer]:
+                - /url: /produtos
+            - listitem [ref=e277]:
+              - link "Nossa história" [ref=e278] [cursor=pointer]:
+                - /url: /sobre
+        - generic [ref=e279]:
+          - paragraph [ref=e280]: Redes sociais
+          - generic [ref=e281]:
+            - link "@ld_aurafit" [ref=e282] [cursor=pointer]:
+              - /url: https://instagram.com/ld_aurafit
+              - img [ref=e283]
+              - text: "@ld_aurafit"
+            - link "WhatsApp" [ref=e286] [cursor=pointer]:
+              - /url: https://wa.me/554991553143?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Aura%20Fit%20%E2%9C%A8
+              - img [ref=e287]
+              - text: WhatsApp
+      - generic [ref=e289]:
+        - paragraph [ref=e290]: © 2026 Aura Fit. Todos os direitos reservados.
+        - paragraph [ref=e291]: Iporã do Oeste - SC
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e297] [cursor=pointer]:
+    - img [ref=e298]

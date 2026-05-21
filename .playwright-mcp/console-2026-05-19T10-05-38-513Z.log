@@ -1,0 +1,434 @@
+[     117ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2477
+[     132ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2477
+[     216ms] [ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <SegmentViewNode type="page" pagePath="page.tsx">
+      <SegmentTrieNode>
+      <HomePage>
+        <PageIntro>
+        <Navbar>
+        <main id="main-content">
+          <Hero>
+          <BrandPartners>
+            <section className="overflow-h..." style={{...}}>
+              <div>
+              <motion.div initial={{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}} ...>
+                <div className="pb-24 md:p..." style={{opacity:0}} ref={function useMotionRef.useCallback}>
+                  <div style={{overflow:"..."}}>
+                    <div style={{display:"flex", ...}}>
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Run More"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Frunmore.png&w=256&q=75 1x, /_next/image?url=%2Flogos%2..."}
+                          src={"/_next/image?url=%2Flogos%2Frunmore.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Live!"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Flive.png&w=256&q=75 1x, /_next/image?url=%2Flogos%2Fli..."}
+                          src={"/_next/image?url=%2Flogos%2Flive.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Lupo"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Flupo.png&w=256&q=75 1x, /_next/image?url=%2Flogos%2Flu..."}
+                          src={"/_next/image?url=%2Flogos%2Flupo.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Fila"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Ffila.png&w=256&q=75 1x, /_next/image?url=%2Flogos%2Ffi..."}
+                          src={"/_next/image?url=%2Flogos%2Ffila.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Under Armour"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Funderarmour.png&w=256&q=75 1x, /_next/image?url=%2Flog..."}
+                          src={"/_next/image?url=%2Flogos%2Funderarmour.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Olympikus"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Folympikus.png&w=256&q=75 1x, /_next/image?url=%2Flogos..."}
+                          src={"/_next/image?url=%2Flogos%2Folympikus.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Adidas"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Fadidas.png&w=256&q=75 1x, /_next/image?url=%2Flogos%2F..."}
+                          src={"/_next/image?url=%2Flogos%2Fadidas.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Run More"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Frunmore.png&w=256&q=75 1x, /_next/image?url=%2Flogos%2..."}
+                          src={"/_next/image?url=%2Flogos%2Frunmore.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Live!"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Flive.png&w=256&q=75 1x, /_next/image?url=%2Flogos%2Fli..."}
+                          src={"/_next/image?url=%2Flogos%2Flive.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Lupo"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Flupo.png&w=256&q=75 1x, /_next/image?url=%2Flogos%2Flu..."}
+                          src={"/_next/image?url=%2Flogos%2Flupo.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Fila"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Ffila.png&w=256&q=75 1x, /_next/image?url=%2Flogos%2Ffi..."}
+                          src={"/_next/image?url=%2Flogos%2Ffila.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Under Armour"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Funderarmour.png&w=256&q=75 1x, /_next/image?url=%2Flog..."}
+                          src={"/_next/image?url=%2Flogos%2Funderarmour.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Olympikus"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Folympikus.png&w=256&q=75 1x, /_next/image?url=%2Flogos..."}
+                          src={"/_next/image?url=%2Flogos%2Folympikus.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+                      <div style={{margin:"0 ...", ...}}>
+                        <img
+                          alt="Adidas"
+                          fetchPriority={undefined}
+                          loading="lazy"
+                          width={160}
+                          height={64}
+                          decoding="async"
+                          data-nimg="1"
+                          className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                          style={{
++                           color: "transparent"
+-                           color: "transparent"
++                           height: 64
++                           width: "auto"
+-                           width: "auto"
++                           objectFit: "contain"
++                           mixBlendMode: "multiply"
+-                           object-fit: "contain"
+-                           mix-blend-mode: "multiply"
+                          }}
+                          sizes={undefined}
+                          srcSet={"/_next/image?url=%2Flogos%2Fadidas.png&w=256&q=75 1x, /_next/image?url=%2Flogos%2F..."}
+                          src={"/_next/image?url=%2Flogos%2Fadidas.png&w=384&q=75"}
+                          ref={function}
+                          onLoad={function onLoad}
+                          onError={function onError}
+                        >
+          ...
+        ...
+    ...
+ @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3318
+[     236ms] [WARNING] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2477
+[    4540ms] [WARNING] The resource http://localhost:3000/_next/static/media/8bd76523131fa0fc-s.p.0jox806dnq5~c.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[    8472ms] [WARNING] The resource http://localhost:3000/_next/static/media/8bd76523131fa0fc-s.p.0jox806dnq5~c.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[   13705ms] [WARNING] The resource http://localhost:3000/_next/static/media/8bd76523131fa0fc-s.p.0jox806dnq5~c.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[   18605ms] [WARNING] The resource http://localhost:3000/_next/static/media/8bd76523131fa0fc-s.p.0jox806dnq5~c.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[   23838ms] [WARNING] The resource http://localhost:3000/_next/static/media/8bd76523131fa0fc-s.p.0jox806dnq5~c.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[   29071ms] [WARNING] The resource http://localhost:3000/_next/static/media/8bd76523131fa0fc-s.p.0jox806dnq5~c.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[   38775ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2477
+[   38802ms] [LOG] [Fast Refresh] done in 42ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2477
